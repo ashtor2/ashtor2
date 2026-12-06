@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d17,55:1e1b4b,100:f59e0b&height=180&section=header&text=Astor&fontSize=40&fontColor=fef3c7&animation=fadeIn&fontAlignY=35&desc=Ingeniero%20de%20la%20misi%C3%B3n%20%7C%20Rumbo%20a%20Tau%20Ceti&descSize=16&descAlignY=58&descColor=38bdf8" width="100%" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=540&lines=Amaze!+Amaze!+Amaze!+%E2%9C%A8;Activando+el+Spin+Drive;Desplegando+sondas+Beetle+a+producci%C3%B3n;Fist+my+bump!" alt="Bitácora de misión" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=540&lines=Amaze!+Amaze!+Amaze!+%E2%9C%A8;Activando+el+Spin+Drive;Desplegando+sondas+Beetle;Fist+my+bump!;Confirmando+coordenadas" alt="Bitácora de misión" />
 </div>
 
 ---
