@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d17,55:1e1b4b,100:f59e0b&height=180&section=header&text=Astor&fontSize=40&fontColor=fef3c7&animation=fadeIn&fontAlignY=35&desc=Ingeniero%20de%20la%20misi%C3%B3n%20%7C%20Rumbo%20a%20Tau%20Ceti&descSize=16&descAlignY=58&descColor=38bdf8" width="100%" />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=540&lines=Amaze!+Amaze!+Amaze!+%E2%9C%A8;Alimentando+el+Spin+Drive+con+caf%C3%A9+y+c%C3%B3digo;Desplegando+sondas+Beetle+a+producci%C3%B3n;Fist+my+bump!+%F0%9F%95%B7%EF%B8%8F%F0%9F%8E%B6" alt="Bitácora de misión" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1000&color=FBBF24&center=true&vCenter=true&width=540&lines=Amaze!+Amaze!+Amaze!+%E2%9C%A8;Activando+el+Spin+Drive;Desplegando+sondas+Beetle+a+producci%C3%B3n;Fist+my+bump!" alt="Bitácora de misión" />
 </div>
 
 ---
@@ -11,8 +11,8 @@
 ```json
 {
   "tripulante": "Astor Millán Aguilar",
-  "ubicacion": "Órbita de Tau Ceti (en remoto desde la Tierra)",
-  "estado_nave": "Spin Drive deshabilitado: soporte vital operativo",
+  "ubicacion": "Órbita de Tau Ceti (en remoto desde Sevilla, España)",
+  "estado_nave": "Spin Drive deshabilitado: soporte vital operativo, pasajeros inactivos",
   "mision_actual": "Poner en marcha mis primeros proyectos",
 }
 ```
@@ -28,12 +28,6 @@
 ![C++](https://img.shields.io/badge/C++-0b0d17?style=for-the-badge&logo=react&logoColor=38bdf8)
 ![Java](https://img.shields.io/badge/Java-0b0d17?style=for-the-badge&logo=nodedotjs&logoColor=fbbf24)
 ![Linux](https://img.shields.io/badge/Linux-0b0d17?style=for-the-badge&logo=linux&logoColor=fbbf24)
-
-<br/>
-
-![Astrophage](https://img.shields.io/badge/Astrophage-99.8%25%20Enriched-f59e0b?style=flat-square)
-![Eridian Status](https://img.shields.io/badge/Rocky-Amaze!%20Amaze!%20Amaze!-38bdf8?style=flat-square)
-![Gravity](https://img.shields.io/badge/Centrifuge-1.0g%20Nominal-1e1b4b?style=flat-square)
 
 </div>
 
