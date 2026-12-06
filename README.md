@@ -25,9 +25,8 @@
 
 ![Python](https://img.shields.io/badge/Python-0b0d17?style=for-the-badge&logo=python&logoColor=fbbf24)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0b0d17?style=for-the-badge&logo=typescript&logoColor=38bdf8)
-![React](https://img.shields.io/badge/React-0b0d17?style=for-the-badge&logo=react&logoColor=38bdf8)
-![Node.js](https://img.shields.io/badge/Node.js-0b0d17?style=for-the-badge&logo=nodedotjs&logoColor=fbbf24)
-![Docker](https://img.shields.io/badge/Docker-0b0d17?style=for-the-badge&logo=docker&logoColor=38bdf8)
+![C++](https://img.shields.io/badge/C++-0b0d17?style=for-the-badge&logo=react&logoColor=38bdf8)
+![Java](https://img.shields.io/badge/Java-0b0d17?style=for-the-badge&logo=nodedotjs&logoColor=fbbf24)
 ![Linux](https://img.shields.io/badge/Linux-0b0d17?style=for-the-badge&logo=linux&logoColor=fbbf24)
 
 <br/>
